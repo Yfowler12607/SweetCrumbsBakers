@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | North Star Bakery</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact North Star Bakery</h1>
+        <p>Questions, Special Orders, and Pre-Orders</p>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a> |
+            <a href="products.html">Our Products</a> |
+            <a href="about.html">About Our Bakery</a> |
+            <a href="contact.html">Contact and Pre-Orders</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Get in Touch</h2>
+
+            <p>
+                We'd love to hear from you!
+                Whether you're planning a family
+                celebration, ordering fresh bread,
+                or asking about our products,
+                we're here to help.
+            </p>
+        </section>
+
+        <section>
+            <h2>Bakery Inquiry and Pre-Order Form</h2>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Customer Information</legend>
+
+                    <label for="customer-name">
+                        Full Name:
+                    </label>
+
+                    <input type="text"
+                           id="customer-name"
+                           name="customer-name"
+                           required
+                           minlength="2"
+                           maxlength="80">
+
+                    <br><br>
+
+                    <label for="customer-email">
+                        Email Address:
+                    </label>
+
+                    <input type="email"
+                           id="customer-email"
+                           name="customer-email"
+                           required>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Request Information</legend>
+
+                    <p>Request Type:</p>
+
+                    <input type="radio"
+                           id="preorder"
+                           name="request-type"
+                           value="preorder"
+                           required>
+
+                    <label for="preorder">
+                        Pre-Order
+                    </label>
+
+                    <br>
+
+                    <input type="radio"
+                           id="question"
+                           name="request-type"
+                           value="question">
+
+                    <label for="question">
+                        General Question
+                    </label>
+
+                    <br><br>
+
+                    <label for="pickup-date">
+                        Preferred Pickup Date:
+                    </label>
+
+                    <input type="date"
+                           id="pickup-date"
+                           name="pickup-date">
+
+                    <br><br>
+
+                    <label for="item-details">
+                        Item Details or Questions:
+                    </label>
+
+                    <br>
+
+                    <textarea id="item-details"
+                              name="item-details"
+                              rows="5"
+                              cols="40"
+                              required
+                              minlength="10"
+                              placeholder="Describe your order or question"></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Allergy Information</legend>
+
+                    <label for="allergy-notes">
+                        Allergy Notes (If Applicable):
+                    </label>
+
+                    <br>
+
+                    <textarea id="allergy-notes"
+                              name="allergy-notes"
+                              rows="4"
+                              cols="40"
+                              placeholder="List any food allergies or dietary concerns"></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">
+                    Submit Request
+                </button>
+
+                <button type="reset">
+                    Clear Form
+                </button>
+
+            </form>
+
+            <p>
+                Please note: Submitting this form
+                does not automatically confirm
+                your bakery order.
+            </p>
+        </section>
+
+        <section>
+            <h2>Location and Hours</h2>
+
+            <p>
+                North Star Neighborhood Bakery
+            </p>
+
+            <p>
+                Visit us at our neighborhood bakery
+                for freshly baked breads, pastries,
+                and cakes.
+            </p>
+
+            <h3>Hours of Operation</h3>
+
+            <ul>
+                <li>Monday - Friday: 7:00 AM - 6:00 PM</li>
+                <li>Saturday: 8:00 AM - 5:00 PM</li>
+                <li>Sunday: 9:00 AM - 2:00 PM</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 North Star Bakery.
+           All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
