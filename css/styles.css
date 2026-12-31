@@ -1,0 +1,18 @@
+:root {
+  --ink: #2f1d12;
+  --ink-soft: #5f4a3a;
+  --cream: #fffaf2;
+  --cream-alt: #f7ebda;
+  --white: #fffdf9;
+  --line: #e8d6c0;
+  --accent: #ad5327;
+  --accent-dark: #873f1c;
+  --honey: #c98f4b;
+
+  --serif: "Young Serif", Georgia, "Times New Roman", serif;
+  --sans: "Karla", -apple-system, "Segoe UI",
+          Roboto, Helvetica, Arial, sans-serif;
+
+  --radius: 12px;
+  --wrap: 1140px;
+}
