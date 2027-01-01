@@ -695,3 +695,51 @@ input[type="checkbox"] {
     }
 
 }
+/* ==========================================
+   TOUCHSTONE 4
+   INTERACTIVE FEATURES
+   ========================================== */
+
+/* Favorites Section */
+
+#favorites-list {
+    margin-top: 1.5rem;
+}
+
+#favorites-list li {
+    margin-bottom: 1rem;
+}
+
+#favorites-list button {
+    margin-left: 1rem;
+}
+
+/* Dynamic Messages */
+
+#favorite-message,
+#form-message {
+    margin-top: 1rem;
+    font-weight: 700;
+    color: var(--accent-dark);
+}
+
+/* Form Validation Errors */
+
+.error-message {
+    display: block;
+    margin-top: 0.35rem;
+    color: #a12622;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Responsive Favorites Buttons */
+
+@media (max-width: 640px) {
+
+    #favorites-list button {
+        display: block;
+        margin: 0.5rem 0 0;
+    }
+
+}

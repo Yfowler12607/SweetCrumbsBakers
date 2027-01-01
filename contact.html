@@ -158,9 +158,10 @@
 
                 <!-- Bakery Contact Form -->
                 <form class="form-card"
+                      id="bakery-form"
                       action="#"
-                      method="get">
-
+                      method="get"
+                      novalidate>
                     <!-- Customer Information -->
                     <fieldset>
 
@@ -184,6 +185,11 @@
                                 maxlength="80"
                                 autocomplete="name">
 
+                                <!-- Name Validation Error -->
+                                <span id="name-error"
+                                      class="error-message"
+                                      role="alert"></span>
+
                         </div>
 
                         <div class="field">
@@ -199,6 +205,11 @@
                                 name="customer-email"
                                 required
                                 autocomplete="email">
+                               
+                                <!-- Email Validation Error -->
+                                <span id="email-error"
+                                      class="error-message"
+                                      role="alert"></span>
 
                         </div>
 
@@ -278,6 +289,11 @@
                                 minlength="10"
                                 placeholder="Describe your order or question"></textarea>
 
+                                <!-- Order Details Validation Error -->
+                                <span id="details-error"
+                                      class="error-message"
+                                      role="alert"></span>
+
                         </div>
 
                     </fieldset>
@@ -321,6 +337,11 @@
                         </button>
 
                     </div>
+                    
+                    <!-- Form Validation Feedback -->
+                    <p id="form-message"
+                       role="status"
+                       aria-live="polite"></p>
 
                     <p class="hint mt-2">
                         Please note: Submitting this form
@@ -507,6 +528,12 @@
         </div>
 
     </footer>
+    
+ <!-- =====================================
+         TOUCHSTONE 4: FORM VALIDATION
+    ====================================== -->
+
+    <script src="js/validation.js" defer></script>
 
 </body>
 </html>
