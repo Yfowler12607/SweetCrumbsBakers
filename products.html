@@ -356,7 +356,102 @@
             </div>
 
         </section>
+        <!-- =====================================
+             INTERACTIVE BAKERY FAVORITES
+        ====================================== -->
 
+        <section class="section section--alt"
+                 aria-labelledby="favorites-heading">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Your Bakery Favorites
+                </p>
+
+                <h2 id="favorites-heading">
+                    Save Your Favorite Bakery Items
+                </h2>
+
+                <p>
+                    Select your favorite baked goods
+                    and save them for your next visit.
+                </p>
+
+                <!-- Product Selection -->
+                <div class="field">
+
+                    <label for="favorite-product">
+                        Choose a Bakery Product
+                    </label>
+
+                    <select id="favorite-product">
+
+                        <option value="">
+                            Select a product
+                        </option>
+
+                        <option value="sourdough">
+                            Sourdough Bread
+                        </option>
+
+                        <option value="croissant">
+                            Butter Croissant
+                        </option>
+
+                        <option value="muffin">
+                            Blueberry Muffin
+                        </option>
+
+                        <option value="signature">
+                            Signature Artisan Loaf
+                        </option>
+
+                        <option value="cake">
+                            Vanilla Celebration Cake
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Add Favorite Button -->
+                <button
+                    class="btn btn--primary"
+                    type="button"
+                    id="add-favorite">
+
+                    Add to Favorites
+
+                </button>
+
+                <!-- Dynamic Feedback -->
+                <p id="favorite-message"
+                   role="status"
+                   aria-live="polite"></p>
+
+                <!-- Saved Favorites -->
+                <h3>
+                    Your Saved Favorites
+                </h3>
+
+                <ul id="favorites-list"
+                    class="feature-list"></ul>
+
+                <div class="btn-row">
+
+                    <a class="btn btn--ghost"
+                       href="contact.html">
+
+                        Request a Pre-Order
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
     </main>
 
     <!-- =====================================
@@ -429,6 +524,10 @@
         </div>
 
     </footer>
+<!-- =====================================
+         TOUCHSTONE 4: JAVASCRIPT FAVORITES
+    ====================================== -->
 
+    <script src="js/favorites.js" defer></script>
 </body>
 </html>
