@@ -1,130 +1,433 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Website Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Our Products | North Star Bakery</title>
+
+    <meta name="description"
+          content="Explore freshly baked artisan breads, pastries, and custom cakes from North Star Neighborhood Bakery.">
+
+    <!-- Bakery Favicon -->
+    <link rel="icon"
+          href="assets/img/bakery-logo_c.png"
+          type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&amp;family=Young+Serif&amp;display=swap"
+          rel="stylesheet">
+
+    <!-- Shared Website CSS -->
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>North Star Bakery</h1>
-        <p>Explore Our Freshly Baked Products</p>
+    <!-- Accessibility Skip Link -->
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
 
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="products.html">Our Products</a> |
-            <a href="about.html">About Our Bakery</a> |
-            <a href="contact.html">Contact and Pre-Orders</a>
-        </nav>
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="wrap header-inner">
+
+            <!-- Bakery Branding -->
+            <a class="brand" href="index.html">
+
+                <img class="brand-mark"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <span class="brand-text">
+
+                    <span class="brand-name">
+                        North Star Neighborhood Bakery
+                    </span>
+
+                    <span class="brand-tag">
+                        Freshly Baked with Love Every Day!
+                    </span>
+
+                </span>
+
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="site-nav"
+                 aria-label="Main navigation">
+
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html"
+                           aria-current="page">
+                            Our Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About Our Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact and Pre-Orders
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div>
+
     </header>
 
-    <main>
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
 
-        <section>
-            <h2>Our Bakery Products</h2>
+    <main id="main">
 
-            <p>
-                At North Star Bakery, we prepare
-                delicious baked goods using quality
-                ingredients. From fresh bread to
-                homemade cakes, there's something
-                for everyone to enjoy.
-            </p>
+        <!-- Introduction -->
+        <section class="section"
+                 aria-labelledby="products-heading">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Fresh From Our Oven
+                </p>
+
+                <h1 id="products-heading">
+                    Our Bakery Products
+                </h1>
+
+                <p class="lede">
+                    At North Star Bakery, we prepare
+                    delicious baked goods using quality
+                    ingredients. From fresh bread to
+                    homemade cakes, there's something
+                    for everyone to enjoy.
+                </p>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Artisan Breads</h2>
+        <!-- =================================
+             ARTISAN BREADS
+        ================================== -->
 
-            <img src="/Users/yurif/Downloads/Bakery_c/bakery-bread_c.png"
-                 alt="Selection of freshly baked artisan breads"
-                 width="400">
+        <section class="section section--alt"
+                 aria-labelledby="bread-heading">
 
-            <p>
-                Our breads are baked fresh and are
-                perfect for breakfast, lunch, or dinner.
-            </p>
+            <div class="wrap split">
 
-            <ul>
-                <li>Sourdough Bread: $6 - $9</li>
-                <li>Whole Wheat Bread: $5 - $8</li>
-                <li>French Baguette: $4 - $6</li>
-            </ul>
+                <figure class="feature-media">
+
+                    <img
+                        src="assets/img/bakery-bread_c.png"
+                        alt="Selection of freshly baked artisan breads"
+                        width="500"
+                        loading="lazy">
+
+                    <figcaption>
+                        Fresh artisan breads prepared
+                        at North Star Bakery.
+                    </figcaption>
+
+                </figure>
+
+                <div>
+
+                    <p class="eyebrow">
+                        Baked Fresh
+                    </p>
+
+                    <h2 id="bread-heading">
+                        Artisan Breads
+                    </h2>
+
+                    <p>
+                        Our breads are baked fresh and are
+                        perfect for breakfast, lunch,
+                        or dinner.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Sourdough Bread: $6 - $9</li>
+                        <li>Whole Wheat Bread: $5 - $8</li>
+                        <li>French Baguette: $4 - $6</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Our Signature Loaf</h2>
+        <!-- =================================
+             SIGNATURE LOAF
+        ================================== -->
 
-            <figure>
-                <img src="/Users/yurif/Downloads/Bakery_c/bakery-storefront_c.png"
-                     alt="Freshly baked Signature Loaf with a golden crust"
-                     width="400">
+        <section class="section"
+                 aria-labelledby="signature-heading">
 
-                <figcaption>
-                    North Star Signature Loaf:
-                    Handmade and baked fresh for our
-                    neighborhood customers.
-                </figcaption>
-            </figure>
+            <div class="wrap split">
 
-            <p>
-                Our Signature Loaf is one of our
-                customer favorites, made with simple
-                ingredients and traditional baking
-                techniques.
-            </p>
+                <div>
 
-            <p>Price Range: $7 - $10</p>
+                    <p class="eyebrow">
+                        Customer Favorite
+                    </p>
+
+                    <h2 id="signature-heading">
+                        Our Signature Loaf
+                    </h2>
+
+                    <p>
+                        Our Signature Loaf is one of our
+                        customer favorites, made with simple
+                        ingredients and traditional baking
+                        techniques.
+                    </p>
+
+                    <p class="price-range">
+                        Price Range: $7 - $10
+                    </p>
+
+                    <div class="btn-row">
+
+                        <a class="btn btn--primary"
+                           href="contact.html">
+                            Request a Signature Loaf
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <figure class="feature-media">
+
+                    <img
+                        src="assets/img/bakery-signature-loaf_c.png"
+                        alt="Freshly baked Signature Loaf with a golden crust"
+                        width="500"
+                        loading="lazy">
+
+                    <figcaption>
+                        North Star Signature Loaf:
+                        Handmade and baked fresh for
+                        our neighborhood customers.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Pastries and Sweet Treats</h2>
+        <!-- =================================
+             PASTRIES
+        ================================== -->
 
-            <p>
-                Enjoy a delicious treat with your
-                morning coffee or afternoon break.
-            </p>
+        <section class="section section--alt"
+                 aria-labelledby="pastries-heading">
 
-            <ul>
-                <li>Butter Croissants: $3 - $5</li>
-                <li>Blueberry Muffins: $3 - $4</li>
-                <li>Cinnamon Rolls: $4 - $6</li>
-                <li>Chocolate Cookies: $2 - $4</li>
-            </ul>
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Sweet Treats
+                </p>
+
+                <h2 id="pastries-heading">
+                    Pastries and Sweet Treats
+                </h2>
+
+                <p class="lede">
+                    Enjoy a delicious treat with your
+                    morning coffee or afternoon break.
+                </p>
+
+                <div class="grid-2 mt-2">
+
+                    <article class="card">
+                        <h3>Butter Croissants</h3>
+                        <p>$3 - $5</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Blueberry Muffins</h3>
+                        <p>$3 - $4</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Cinnamon Rolls</h3>
+                        <p>$4 - $6</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Chocolate Cookies</h3>
+                        <p>$2 - $4</p>
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Cakes and Special Orders</h2>
+        <!-- =================================
+             CAKES
+        ================================== -->
 
-            <p>
-                Celebrate birthdays, family gatherings,
-                and special events with our homemade cakes.
-            </p>
+        <section class="section"
+                 aria-labelledby="cakes-heading">
 
-            <ul>
-                <li>Vanilla Celebration Cake: $25 - $45</li>
-                <li>Chocolate Layer Cake: $30 - $50</li>
-                <li>Custom Event Cakes: Starting at $45</li>
-            </ul>
+            <div class="wrap">
 
-            <p>
-                Prices may vary depending on size,
-                decorations, and customization.
-            </p>
+                <p class="eyebrow">
+                    Made for Celebrations
+                </p>
 
-            <p>
-                <a href="contact.html">
-                    Request a Cake or Bakery Pre-Order
-                </a>
-            </p>
+                <h2 id="cakes-heading">
+                    Cakes and Special Orders
+                </h2>
+
+                <p>
+                    Celebrate birthdays, family gatherings,
+                    and special events with our homemade cakes.
+                </p>
+
+                <div class="grid-2 mt-2">
+
+                    <article class="card">
+                        <h3>Vanilla Celebration Cake</h3>
+                        <p>$25 - $45</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Chocolate Layer Cake</h3>
+                        <p>$30 - $50</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Custom Event Cakes</h3>
+                        <p>Starting at $45</p>
+                    </article>
+
+                </div>
+
+                <p class="hint mt-2">
+                    Prices may vary depending on size,
+                    decorations, and customization.
+                </p>
+
+                <div class="btn-row">
+
+                    <a class="btn btn--primary"
+                       href="contact.html">
+                        Request a Cake or Bakery Pre-Order
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 North Star Bakery.
-           All Rights Reserved.</p>
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="wrap footer-grid">
+
+            <div>
+
+                <img class="footer-logo"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <h2 class="footer-title">
+                    North Star Neighborhood Bakery
+                </h2>
+
+                <p>
+                    Freshly Baked with Love Every Day!
+                </p>
+
+                <p>
+                    Serving our neighborhood with
+                    delicious breads, pastries,
+                    muffins, and custom cakes.
+                </p>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <h2 class="footer-title">
+                    Explore Our Website
+                </h2>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="about.html">About Our Bakery</a></li>
+                    <li><a href="contact.html">Contact and Pre-Orders</a></li>
+                </ul>
+
+            </nav>
+
+            <div>
+
+                <h2 class="footer-title">
+                    Bakery Hours
+                </h2>
+
+                <p>
+                    Monday - Friday: 7 AM - 6 PM<br>
+                    Saturday: 8 AM - 5 PM<br>
+                    Sunday: 9 AM - 2 PM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>
+                &copy; 2026 North Star Bakery.
+                All Rights Reserved.
+            </p>
+        </div>
+
     </footer>
 
 </body>

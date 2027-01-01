@@ -1,193 +1,511 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Website Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Contact Us | North Star Bakery</title>
+
+    <meta name="description"
+          content="Contact North Star Bakery with questions, special orders, and bakery pre-order requests.">
+
+    <!-- Bakery Favicon -->
+    <link rel="icon"
+          href="assets/img/bakery-logo_c.png"
+          type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&amp;family=Young+Serif&amp;display=swap"
+          rel="stylesheet">
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Contact North Star Bakery</h1>
-        <p>Questions, Special Orders, and Pre-Orders</p>
+    <!-- Accessibility Skip Link -->
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
 
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="products.html">Our Products</a> |
-            <a href="about.html">About Our Bakery</a> |
-            <a href="contact.html">Contact and Pre-Orders</a>
-        </nav>
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="wrap header-inner">
+
+            <a class="brand" href="index.html">
+
+                <img class="brand-mark"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <span class="brand-text">
+
+                    <span class="brand-name">
+                        North Star Neighborhood Bakery
+                    </span>
+
+                    <span class="brand-tag">
+                        Freshly Baked with Love Every Day!
+                    </span>
+
+                </span>
+
+            </a>
+
+            <nav class="site-nav"
+                 aria-label="Main navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+
+                    <li>
+                        <a href="products.html">
+                            Our Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About Our Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html"
+                           aria-current="page">
+                            Contact and Pre-Orders
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div>
+
     </header>
 
-    <main>
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
 
-        <section>
-            <h2>Get in Touch</h2>
+    <main id="main">
 
-            <p>
-                We'd love to hear from you!
-                Whether you're planning a family
-                celebration, ordering fresh bread,
-                or asking about our products,
-                we're here to help.
-            </p>
+        <!-- =================================
+             CONTACT INTRODUCTION
+        ================================== -->
+
+        <section class="section"
+                 aria-labelledby="contact-heading">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    We'd Love to Hear from You
+                </p>
+
+                <h1 id="contact-heading">
+                    Contact North Star Bakery
+                </h1>
+
+                <h2>
+                    Questions, Special Orders,
+                    and Pre-Orders
+                </h2>
+
+                <p class="lede">
+                    Whether you're planning a family
+                    celebration, ordering fresh bread,
+                    or asking about our products,
+                    we're here to help.
+                </p>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Bakery Inquiry and Pre-Order Form</h2>
+        <!-- =================================
+             PRE-ORDER FORM
+        ================================== -->
 
-            <form action="#" method="get">
+        <section class="section section--alt"
+                 aria-labelledby="form-heading">
 
-                <fieldset>
-                    <legend>Customer Information</legend>
+            <div class="wrap">
 
-                    <label for="customer-name">
-                        Full Name:
-                    </label>
+                <h2 id="form-heading">
+                    Bakery Inquiry and Pre-Order Form
+                </h2>
 
-                    <input type="text"
-                           id="customer-name"
-                           name="customer-name"
-                           required
-                           minlength="2"
-                           maxlength="80">
+                <p>
+                    Complete the form below to send
+                    a bakery inquiry or pre-order request.
+                </p>
 
-                    <br><br>
+                <!-- Bakery Contact Form -->
+                <form class="form-card"
+                      action="#"
+                      method="get">
 
-                    <label for="customer-email">
-                        Email Address:
-                    </label>
+                    <!-- Customer Information -->
+                    <fieldset>
 
-                    <input type="email"
-                           id="customer-email"
-                           name="customer-email"
-                           required>
+                        <legend>
+                            Customer Information
+                        </legend>
 
-                </fieldset>
+                        <div class="field">
 
-                <br>
+                            <label for="customer-name">
+                                Full Name
+                                <span class="req">*</span>
+                            </label>
 
-                <fieldset>
-                    <legend>Request Information</legend>
+                            <input
+                                type="text"
+                                id="customer-name"
+                                name="customer-name"
+                                required
+                                minlength="2"
+                                maxlength="80"
+                                autocomplete="name">
 
-                    <p>Request Type:</p>
+                        </div>
 
-                    <input type="radio"
-                           id="preorder"
-                           name="request-type"
-                           value="preorder"
-                           required>
+                        <div class="field">
 
-                    <label for="preorder">
-                        Pre-Order
-                    </label>
+                            <label for="customer-email">
+                                Email Address
+                                <span class="req">*</span>
+                            </label>
 
-                    <br>
+                            <input
+                                type="email"
+                                id="customer-email"
+                                name="customer-email"
+                                required
+                                autocomplete="email">
 
-                    <input type="radio"
-                           id="question"
-                           name="request-type"
-                           value="question">
+                        </div>
 
-                    <label for="question">
-                        General Question
-                    </label>
+                    </fieldset>
 
-                    <br><br>
+                    <!-- Request Information -->
+                    <fieldset>
 
-                    <label for="pickup-date">
-                        Preferred Pickup Date:
-                    </label>
+                        <legend>
+                            Request Information
+                        </legend>
 
-                    <input type="date"
-                           id="pickup-date"
-                           name="pickup-date">
+                        <fieldset class="fieldset--inner">
 
-                    <br><br>
+                            <legend>
+                                Request Type
+                            </legend>
 
-                    <label for="item-details">
-                        Item Details or Questions:
-                    </label>
+                            <div class="radio-group">
 
-                    <br>
+                                <label for="preorder">
 
-                    <textarea id="item-details"
-                              name="item-details"
-                              rows="5"
-                              cols="40"
-                              required
-                              minlength="10"
-                              placeholder="Describe your order or question"></textarea>
+                                    <input
+                                        type="radio"
+                                        id="preorder"
+                                        name="request-type"
+                                        value="preorder"
+                                        required>
 
-                </fieldset>
+                                    Pre-Order
 
-                <br>
+                                </label>
 
-                <fieldset>
-                    <legend>Allergy Information</legend>
+                                <label for="question">
 
-                    <label for="allergy-notes">
-                        Allergy Notes (If Applicable):
-                    </label>
+                                    <input
+                                        type="radio"
+                                        id="question"
+                                        name="request-type"
+                                        value="question">
 
-                    <br>
+                                    General Question
 
-                    <textarea id="allergy-notes"
-                              name="allergy-notes"
-                              rows="4"
-                              cols="40"
-                              placeholder="List any food allergies or dietary concerns"></textarea>
+                                </label>
 
-                </fieldset>
+                            </div>
 
-                <br>
+                        </fieldset>
 
-                <button type="submit">
-                    Submit Request
-                </button>
+                        <!-- Pickup Date -->
+                        <div class="field">
 
-                <button type="reset">
-                    Clear Form
-                </button>
+                            <label for="pickup-date">
+                                Preferred Pickup Date
+                            </label>
 
-            </form>
+                            <input
+                                type="date"
+                                id="pickup-date"
+                                name="pickup-date">
 
-            <p>
-                Please note: Submitting this form
-                does not automatically confirm
-                your bakery order.
-            </p>
+                        </div>
+
+                        <!-- Order Details -->
+                        <div class="field">
+
+                            <label for="item-details">
+                                Item Details or Questions
+                                <span class="req">*</span>
+                            </label>
+
+                            <textarea
+                                id="item-details"
+                                name="item-details"
+                                rows="5"
+                                required
+                                minlength="10"
+                                placeholder="Describe your order or question"></textarea>
+
+                        </div>
+
+                    </fieldset>
+
+                    <!-- Allergy Information -->
+                    <fieldset>
+
+                        <legend>
+                            Allergy Information
+                        </legend>
+
+                        <div class="field">
+
+                            <label for="allergy-notes">
+                                Allergy Notes (If Applicable)
+                            </label>
+
+                            <textarea
+                                id="allergy-notes"
+                                name="allergy-notes"
+                                rows="4"
+                                placeholder="List any food allergies or dietary concerns"></textarea>
+
+                        </div>
+
+                    </fieldset>
+
+                    <!-- Form Buttons -->
+                    <div class="btn-row">
+
+                        <button
+                            class="btn btn--primary"
+                            type="submit">
+                            Submit Request
+                        </button>
+
+                        <button
+                            class="btn btn--ghost"
+                            type="reset">
+                            Clear Form
+                        </button>
+
+                    </div>
+
+                    <p class="hint mt-2">
+                        Please note: Submitting this form
+                        does not automatically confirm
+                        your bakery order.
+                    </p>
+
+                </form>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Location and Hours</h2>
+        <!-- =================================
+             LOCATION AND HOURS
+        ================================== -->
 
-            <p>
-                North Star Neighborhood Bakery
-            </p>
+        <section class="section"
+                 aria-labelledby="location-heading">
 
-            <p>
-                Visit us at our neighborhood bakery
-                for freshly baked breads, pastries,
-                and cakes.
-            </p>
+            <div class="wrap">
 
-            <h3>Hours of Operation</h3>
+                <p class="eyebrow">
+                    Come Visit Us
+                </p>
 
-            <ul>
-                <li>Monday - Friday: 7:00 AM - 6:00 PM</li>
-                <li>Saturday: 8:00 AM - 5:00 PM</li>
-                <li>Sunday: 9:00 AM - 2:00 PM</li>
-            </ul>
+                <h2 id="location-heading">
+                    Location and Hours
+                </h2>
+
+                <div class="contact-grid mt-2">
+
+                    <!-- Bakery Information -->
+                    <div>
+
+                        <h3>
+                            North Star Neighborhood Bakery
+                        </h3>
+
+                        <p>
+                            Visit us at our neighborhood
+                            bakery for freshly baked
+                            breads, pastries, and cakes.
+                        </p>
+
+                        <p>
+                            Contact us for location details.
+                        </p>
+
+                    </div>
+
+                    <!-- Hours -->
+                    <div class="card">
+
+                        <h3>
+                            Hours of Operation
+                        </h3>
+
+                        <div class="table-wrap">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+                                        <th scope="col">Day</th>
+                                        <th scope="col">Hours</th>
+                                    </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Monday - Friday
+                                        </th>
+                                        <td>
+                                            7:00 AM - 6:00 PM
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Saturday
+                                        </th>
+                                        <td>
+                                            8:00 AM - 5:00 PM
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Sunday
+                                        </th>
+                                        <td>
+                                            9:00 AM - 2:00 PM
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 North Star Bakery.
-           All Rights Reserved.</p>
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="wrap footer-grid">
+
+            <div>
+
+                <img class="footer-logo"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <h2 class="footer-title">
+                    North Star Neighborhood Bakery
+                </h2>
+
+                <p>
+                    Freshly Baked with Love Every Day!
+                </p>
+
+                <p>
+                    Serving our neighborhood with
+                    delicious breads, pastries,
+                    muffins, and custom cakes.
+                </p>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <h2 class="footer-title">
+                    Explore Our Website
+                </h2>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="about.html">About Our Bakery</a></li>
+                    <li><a href="contact.html">Contact and Pre-Orders</a></li>
+                </ul>
+
+            </nav>
+
+            <div>
+
+                <h2 class="footer-title">
+                    Bakery Hours
+                </h2>
+
+                <p>
+                    Monday - Friday: 7 AM - 6 PM<br>
+                    Saturday: 8 AM - 5 PM<br>
+                    Sunday: 9 AM - 2 PM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>
+                &copy; 2026 North Star Bakery.
+                All Rights Reserved.
+            </p>
+        </div>
+
     </footer>
 
 </body>

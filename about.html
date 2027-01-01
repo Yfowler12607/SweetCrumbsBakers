@@ -1,138 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Website Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>About Us | North Star Bakery</title>
+
+    <meta name="description"
+          content="Learn about North Star Bakery, our story, ingredients, baking philosophy, and neighborhood team.">
+
+    <!-- Bakery Favicon -->
+    <link rel="icon"
+          href="assets/img/bakery-logo_c.png"
+          type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&amp;family=Young+Serif&amp;display=swap"
+          rel="stylesheet">
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>About North Star Bakery</h1>
-        <p>Handmade Goodness, Community Connection</p>
+    <!-- Accessibility Skip Link -->
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
 
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="products.html">Our Products</a> |
-            <a href="about.html">About Our Bakery</a> |
-            <a href="contact.html">Contact and Pre-Orders</a>
-        </nav>
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="wrap header-inner">
+
+            <a class="brand" href="index.html">
+
+                <img class="brand-mark"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <span class="brand-text">
+
+                    <span class="brand-name">
+                        North Star Neighborhood Bakery
+                    </span>
+
+                    <span class="brand-tag">
+                        Freshly Baked with Love Every Day!
+                    </span>
+
+                </span>
+
+            </a>
+
+            <nav class="site-nav"
+                 aria-label="Main navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+
+                    <li>
+                        <a href="products.html">
+                            Our Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html"
+                           aria-current="page">
+                            About Our Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact and Pre-Orders
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div>
+
     </header>
 
-    <main>
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
 
-        <section>
-            <h2>Our Story</h2>
+    <main id="main">
 
-            <p>
-                North Star Bakery was created with
-                a simple goal: to bring fresh,
-                homemade baked goods to our local
-                community. We believe a neighborhood
-                bakery should be a welcoming place
-                where customers feel like family.
-            </p>
+        <!-- =================================
+             OUR STORY
+        ================================== -->
 
-            <p>
-                Every loaf of bread, pastry, and cake
-                represents our love for baking and
-                our dedication to serving others.
-            </p>
+        <section class="section"
+                 aria-labelledby="story-heading">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Get to Know Our Bakery
+                </p>
+
+                <h1 id="story-heading">
+                    About North Star Bakery
+                </h1>
+
+                <h2>
+                    Our Story
+                </h2>
+
+                <p class="lede">
+                    North Star Bakery was created with
+                    a simple goal: to bring fresh,
+                    homemade baked goods to our local
+                    community.
+                </p>
+
+                <p>
+                    We believe a neighborhood bakery
+                    should be a welcoming place
+                    where customers feel like family.
+                </p>
+
+                <p>
+                    Every loaf of bread, pastry, and cake
+                    represents our love for baking and
+                    our dedication to serving others.
+                </p>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Our Sourcing Philosophy</h2>
+        <!-- =================================
+             SOURCING PHILOSOPHY
+        ================================== -->
 
-            <p>
-                We believe great baking begins with
-                quality ingredients. Whenever possible,
-                we choose fresh ingredients and support
-                local suppliers.
-            </p>
+        <section class="section section--alt"
+                 aria-labelledby="sourcing-heading">
 
-            <p>
-                Our goal is to create delicious baked
-                goods while maintaining responsible
-                and thoughtful baking practices.
-            </p>
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Quality Ingredients
+                </p>
+
+                <h2 id="sourcing-heading">
+                    Our Sourcing Philosophy
+                </h2>
+
+                <div class="card">
+
+                    <p>
+                        We believe great baking begins
+                        with quality ingredients.
+                        Whenever possible, we choose
+                        fresh ingredients and support
+                        local suppliers.
+                    </p>
+
+                    <p>
+                        Our goal is to create delicious
+                        baked goods while maintaining
+                        responsible and thoughtful
+                        baking practices.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Meet Our Bakery Team</h2>
+        <!-- =================================
+             OUR TEAM
+        ================================== -->
 
-            <h3>Our Head Baker</h3>
+        <section class="section"
+                 aria-labelledby="team-heading">
 
-            <p>
-                Our head baker leads the preparation
-                of our artisan breads and signature
-                bakery favorites.
-            </p>
+            <div class="wrap">
 
-            <h3>Our Pastry Team</h3>
+                <p class="eyebrow">
+                    The People Behind the Bakery
+                </p>
 
-            <p>
-                Our pastry team prepares fresh muffins,
-                croissants, cookies, and other sweet
-                treats for our customers.
-            </p>
+                <h2 id="team-heading">
+                    Meet Our Bakery Team
+                </h2>
 
-            <h3>Our Customer Service Team</h3>
+                <div class="grid-2 mt-2">
 
-            <p>
-                Our friendly customer service team
-                welcomes visitors, answers questions,
-                and assists with special orders.
-            </p>
+                    <article class="card">
+
+                        <h3>Our Head Baker</h3>
+
+                        <p>
+                            Our head baker leads
+                            the preparation of our
+                            artisan breads and signature
+                            bakery favorites.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>Our Pastry Team</h3>
+
+                        <p>
+                            Our pastry team prepares
+                            fresh muffins, croissants,
+                            cookies, and other sweet
+                            treats for our customers.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>Our Customer Service Team</h3>
+
+                        <p>
+                            Our friendly customer
+                            service team welcomes
+                            visitors, answers questions,
+                            and assists with special orders.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Behind the Scenes at Our Bakery</h2>
+        <!-- =================================
+             BEHIND THE SCENES VIDEO
+        ================================== -->
 
-            <p>
-                Take a look behind the scenes and
-                discover the care that goes into
-                preparing our baked goods.
-            </p>
+        <section class="section section--alt"
+                 aria-labelledby="video-heading">
 
-            <video controls
-                   width="500"
-                   style="max-width: 100%; height: auto;">
+            <div class="wrap">
 
-                <source src="/Users/yurif/Downloads/Bakery_c/bakery-behind-scenes_c.mp4"
-                        type="video/mp4">
+                <p class="eyebrow">
+                    Inside Our Bakery
+                </p>
 
-                Your browser does not support HTML5 video.
-                Please contact our bakery to learn more
-                about our baking process.
+                <h2 id="video-heading">
+                    Behind the Scenes at Our Bakery
+                </h2>
 
-            </video>
+                <p>
+                    Take a look behind the scenes
+                    and discover the care that
+                    goes into preparing our baked goods.
+                </p>
+
+                <figure class="video-figure">
+
+                    <video controls
+                           preload="metadata"
+                           width="760">
+
+                        <source
+                            src="assets/media/bakery-behind-scenes_c.mp4"
+                            type="video/mp4">
+
+                        Your browser does not support
+                        HTML5 video. Please contact
+                        our bakery to learn more about
+                        our baking process.
+
+                    </video>
+
+                    <figcaption>
+                        A behind-the-scenes look
+                        at North Star Bakery.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>A Warm Welcome from Our Bakery</h2>
+        <!-- =================================
+             BAKERY AUDIO
+        ================================== -->
 
-            <p>
-                Listen to our bakery's welcome message.
-            </p>
+        <section class="section"
+                 aria-labelledby="audio-heading">
 
-            <audio controls>
+            <div class="wrap">
 
-                <source src="/Users/yurif/Downloads/Bakery_c/bakery-welcome_c.mp3"
-                        type="audio/mpeg">
+                <div class="audio-card">
 
-                Your browser does not support HTML5 audio.
-                Please visit our bakery to learn more
-                about our products and services.
+                    <p class="eyebrow">
+                        A Message from Our Bakery
+                    </p>
 
-            </audio>
+                    <h2 id="audio-heading">
+                        A Warm Welcome from Our Bakery
+                    </h2>
+
+                    <p>
+                        Listen to our bakery's
+                        welcome message.
+                    </p>
+
+                    <audio controls preload="none">
+
+                        <source
+                            src="assets/media/bakery-welcome_c.mp3"
+                            type="audio/mpeg">
+
+                        Your browser does not support
+                        HTML5 audio. Please visit
+                        our bakery to learn more
+                        about our products and services.
+
+                    </audio>
+
+                    <p class="fallback-note">
+
+                        <a href="assets/media/bakery-welcome_c.mp3"
+                           download>
+                            Download Our Welcome Message
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 North Star Bakery.
-           All Rights Reserved.</p>
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="wrap footer-grid">
+
+            <div>
+
+                <img class="footer-logo"
+                     src="assets/img/bakery-logo_c.png"
+                     alt="North Star Bakery logo"
+                     width="150">
+
+                <h2 class="footer-title">
+                    North Star Neighborhood Bakery
+                </h2>
+
+                <p>
+                    Freshly Baked with Love Every Day!
+                </p>
+
+                <p>
+                    Serving our neighborhood with
+                    delicious breads, pastries,
+                    muffins, and custom cakes.
+                </p>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <h2 class="footer-title">
+                    Explore Our Website
+                </h2>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="about.html">About Our Bakery</a></li>
+                    <li><a href="contact.html">Contact and Pre-Orders</a></li>
+                </ul>
+
+            </nav>
+
+            <div>
+
+                <h2 class="footer-title">
+                    Bakery Hours
+                </h2>
+
+                <p>
+                    Monday - Friday: 7 AM - 6 PM<br>
+                    Saturday: 8 AM - 5 PM<br>
+                    Sunday: 9 AM - 2 PM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>
+                &copy; 2026 North Star Bakery.
+                All Rights Reserved.
+            </p>
+        </div>
+
     </footer>
 
 </body>

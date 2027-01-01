@@ -1,18 +1,697 @@
+/* ==========================================
+   NORTH STAR BAKERY
+   Shared Website Styles
+   ========================================== */
+
+/* ---------- Color Palette and Fonts ---------- */
+
 :root {
-  --ink: #2f1d12;
-  --ink-soft: #5f4a3a;
-  --cream: #fffaf2;
-  --cream-alt: #f7ebda;
-  --white: #fffdf9;
-  --line: #e8d6c0;
-  --accent: #ad5327;
-  --accent-dark: #873f1c;
-  --honey: #c98f4b;
+    --ink: #2f1d12;
+    --ink-soft: #5f4a3a;
+    --cream: #fffaf2;
+    --cream-alt: #f7ebda;
+    --white: #fffdf9;
+    --line: #e8d6c0;
+    --accent: #ad5327;
+    --accent-dark: #873f1c;
+    --honey: #c98f4b;
 
-  --serif: "Young Serif", Georgia, "Times New Roman", serif;
-  --sans: "Karla", -apple-system, "Segoe UI",
-          Roboto, Helvetica, Arial, sans-serif;
+    --serif: "Young Serif", Georgia, "Times New Roman", serif;
+    --sans: "Karla", Arial, Helvetica, sans-serif;
 
-  --radius: 12px;
-  --wrap: 1140px;
+    --radius: 12px;
+    --wrap: 1140px;
+}
+
+/* ---------- Global Styles ---------- */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.68;
+}
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0 0 1rem;
+    font-family: var(--serif);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+}
+
+h2 {
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+h4 {
+    font-size: 1.15rem;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+a {
+    color: var(--accent-dark);
+}
+
+a:hover {
+    color: var(--ink);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.wrap {
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+}
+
+/* ---------- Accessibility ---------- */
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    padding: 0.75rem 1.25rem;
+    background: var(--ink);
+    color: var(--cream);
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 250, 242, 0.96);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.8rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 60px;
+    height: auto;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-name {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+}
+
+.brand-tag {
+    margin-top: 0.3rem;
+    color: var(--ink-soft);
+    font-size: 0.7rem;
+}
+
+/* ---------- Navigation ---------- */
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: inline-block;
+    padding-bottom: 0.2rem;
+    border-bottom: 2px solid transparent;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: var(--ink);
+    border-bottom-color: var(--honey);
+}
+
+.site-nav a[aria-current="page"] {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+    padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.section--alt {
+    background: var(--cream-alt);
+    border-block: 1px solid var(--line);
+}
+
+.hero {
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.hero-grid,
+.split,
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1.75rem, 5vw, 4rem);
+    align-items: center;
+}
+
+.contact-grid {
+    align-items: start;
+}
+
+.eyebrow {
+    margin-bottom: 1rem;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.lede {
+    max-width: 36rem;
+    color: var(--ink-soft);
+    font-size: 1.15rem;
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+/* ---------- Images ---------- */
+
+.hero-media,
+.feature-media {
+    margin: 0;
+}
+
+.hero-media img,
+.feature-media img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: 0 18px 40px -28px rgba(47, 29, 18, 0.55);
+}
+
+.hero-media img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.feature-media img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+figcaption {
+    margin-top: 0.9rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.85rem 1.7rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn--primary {
+    background: var(--accent);
+    color: #ffffff;
+}
+
+.btn--primary:hover {
+    background: var(--accent-dark);
+    color: #ffffff;
+}
+
+.btn--ghost {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--ink);
+}
+
+.btn--ghost:hover {
+    border-color: var(--ink);
+}
+
+/* ---------- Bakery Cards ---------- */
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.card {
+    padding: 1.65rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: 0 16px 32px -30px rgba(47, 29, 18, 0.5);
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: var(--ink-soft);
+    font-size: 0.97rem;
+}
+
+/* ---------- Featured Product ---------- */
+
+.feature-list {
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.feature-list li {
+    position: relative;
+    margin-bottom: 0.65rem;
+    padding-left: 1.5rem;
+    color: var(--ink-soft);
+}
+
+.feature-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--honey);
+}
+
+/* ---------- Tables ---------- */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.97rem;
+}
+
+th,
+td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+thead th {
+    background: var(--cream-alt);
+    font-size: 0.85rem;
+}
+
+caption {
+    caption-side: bottom;
+    padding-top: 0.75rem;
+    color: var(--ink-soft);
+    font-size: 0.88rem;
+    text-align: left;
+}
+
+/* ---------- Audio ---------- */
+
+.audio-card {
+    padding: 2rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
+}
+
+.audio-card audio {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.fallback-note {
+    margin-top: 1rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+}
+
+/* ---------- Pre-Order Section ---------- */
+
+.cta-band {
+    background: var(--accent-dark);
+    color: #ffffff;
+}
+
+.cta-band h2,
+.cta-band h3 {
+    color: #ffffff;
+}
+
+.cta-band p {
+    max-width: 40rem;
+    color: #f7e2d5;
+}
+
+.cta-band .steps {
+    color: #f7e2d5;
+}
+
+.cta-band .btn--primary {
+    background: var(--cream);
+    color: var(--ink);
+}
+
+.cta-band .btn--primary:hover {
+    background: #ffffff;
+    color: var(--ink);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    padding-block: 3rem 1.75rem;
+    background: var(--cream-alt);
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.footer-logo {
+    width: 132px;
+    height: auto;
+    margin-bottom: 0.9rem;
+}
+
+.footer-title {
+    margin-bottom: 0.85rem;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.footer-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 0.4rem;
+}
+
+.site-footer a {
+    color: var(--accent-dark);
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 900px) {
+
+    .hero-grid,
+    .split,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    .site-nav ul {
+        gap: 1rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+    }
+
+}
+/* ==========================================
+   ADDITIONAL STYLES FOR ALL BAKERY PAGES
+   ========================================== */
+
+
+/* ---------- Product Price Styling ---------- */
+
+.price-range {
+    margin-bottom: 1rem;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+
+/* ---------- Contact Form Styling ---------- */
+
+.form-card {
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: 0 20px 44px -38px rgba(47, 29, 18, 0.7);
+}
+
+fieldset {
+    margin: 0 0 1.75rem;
+    padding: 0;
+    border: 0;
+}
+
+legend {
+    margin-bottom: 1rem;
+    font-family: var(--serif);
+    font-size: 1.25rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 1.25rem;
+}
+
+label {
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.req {
+    color: var(--accent);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.fieldset--inner {
+    margin-bottom: 1.25rem;
+}
+
+.fieldset--inner legend {
+    margin-bottom: 0.6rem;
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 1.05rem;
+    height: 1.05rem;
+    accent-color: var(--accent);
+    flex: none;
+}
+
+
+/* ---------- Form Hints ---------- */
+
+.hint {
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+.hint.mt-2 {
+    margin-top: 1.25rem;
+}
+
+
+/* ---------- Video Styling ---------- */
+
+.video-figure {
+    margin: 0;
+}
+
+.video-figure video {
+    width: 100%;
+    max-width: 760px;
+    border-radius: var(--radius);
+    background: #000000;
+}
+
+
+/* ---------- Responsive Form Styling ---------- */
+
+@media (max-width: 640px) {
+
+    .form-card {
+        padding: 1.25rem;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
 }

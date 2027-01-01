@@ -2,8 +2,12 @@
 <html lang="en">
 
 <head>
-    <!-- Website Information -->
+    <!-- =====================================
+         WEBSITE INFORMATION
+    ====================================== -->
+
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
@@ -16,258 +20,342 @@
     <link rel="icon"
           href="assets/img/bakery-logo_c.png"
           type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&amp;family=Young+Serif&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Shared CSS Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
 </head>
 
 <body>
 
-    <!-- ===================================== -->
-    <!-- HEADER AND NAVIGATION -->
-    <!-- ===================================== -->
+    <!-- Accessibility Skip Link -->
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
 
-    <header>
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
 
-        <!-- Bakery Logo -->
-        <a href="index.html">
-            <img src="assets/img/bakery-logo_c.png"
-                 alt="North Star Bakery logo"
-                 width="150">
-        </a>
+    <header class="site-header">
 
-        <!-- Bakery Name and Slogan -->
-        <p><strong>North Star Neighborhood Bakery</strong></p>
+        <div class="wrap header-inner">
 
-        <p>
-            Freshly Baked with Love Every Day!
-        </p>
+            <!-- Bakery Branding -->
+            <a class="brand" href="index.html">
 
-        <!-- Main Navigation -->
-        <nav aria-label="Main navigation">
+                <img
+                    class="brand-mark"
+                    src="assets/img/bakery-logo_c.png"
+                    alt="North Star Bakery logo"
+                    width="150">
 
-            <ul>
-                <li>
-                    <a href="index.html"
-                       aria-current="page">Home</a>
-                </li>
+                <span class="brand-text">
 
-                <li>
-                    <a href="products.html">Our Products</a>
-                </li>
+                    <span class="brand-name">
+                        North Star Neighborhood Bakery
+                    </span>
 
-                <li>
-                    <a href="about.html">About Our Bakery</a>
-                </li>
+                    <span class="brand-tag">
+                        Freshly Baked with Love Every Day!
+                    </span>
 
-                <li>
-                    <a href="contact.html">
-                        Contact and Pre-Orders
-                    </a>
-                </li>
-            </ul>
+                </span>
 
-        </nav>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="site-nav"
+                 aria-label="Main navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html"
+                           aria-current="page">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">
+                            Our Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About Our Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact and Pre-Orders
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
 
     </header>
 
-    <hr>
-
-    <!-- ===================================== -->
-    <!-- MAIN WEBSITE CONTENT -->
-    <!-- ===================================== -->
+    <!-- =====================================
+         MAIN WEBSITE CONTENT
+    ====================================== -->
 
     <main id="main">
 
-        <!-- ================================= -->
-        <!-- SECTION 1: WELCOME -->
-        <!-- ================================= -->
+        <!-- =================================
+             SECTION 1: WELCOME
+        ================================== -->
 
-        <section aria-labelledby="welcome-heading">
+        <section class="hero"
+                 aria-labelledby="welcome-heading">
 
-            <h1 id="welcome-heading">
-                Welcome to North Star Bakery!
-            </h1>
+            <div class="wrap hero-grid">
 
-            <h2>
-                Freshly Baked Goodness, Made Just for You
-            </h2>
+                <!-- Welcome Text -->
+                <div>
 
-            <p>
-                Welcome to North Star, your friendly
-                neighborhood bakery! We believe that
-                freshly baked bread, delicious pastries,
-                and homemade treats bring people together.
-            </p>
+                    <p class="eyebrow">
+                        Your Friendly Neighborhood Bakery
+                    </p>
 
-            <p>
-                Every morning, our bakery prepares a
-                delicious selection of artisan breads,
-                pastries, muffins, and specialty desserts
-                using quality ingredients and traditional
-                baking techniques.
-            </p>
+                    <h1 id="welcome-heading">
+                        Welcome to North Star Bakery!
+                    </h1>
 
-            <p>
-                Whether you're stopping by before work,
-                enjoying a weekend treat, or picking up
-                something special for your family,
-                we're always happy to serve you.
-            </p>
+                    <h2>
+                        Freshly Baked Goodness,
+                        Made Just for You
+                    </h2>
 
-            <!-- Bakery Storefront Image -->
-            <figure>
+                    <p class="lede">
+                        Welcome to North Star, your friendly
+                        neighborhood bakery! We believe that
+                        freshly baked bread, delicious pastries,
+                        and homemade treats bring people together.
+                    </p>
 
-                <img src="/Users/yurif/Downloads/Bakery_c/bakery-logo_c.png"
-                     alt="Neighborhood bakery storefront featuring fresh breads and pastries"
-                     width="600"
-                     loading="eager">
+                    <p>
+                        Every morning, our bakery prepares a
+                        delicious selection of artisan breads,
+                        pastries, muffins, and specialty desserts
+                        using quality ingredients and traditional
+                        baking techniques.
+                    </p>
 
-                <figcaption>
-                    Stop by North Star Bakery and enjoy
-                    something freshly baked.
-                </figcaption>
+                    <p>
+                        Whether you're stopping by before work,
+                        enjoying a weekend treat, or picking up
+                        something special for your family,
+                        we're always happy to serve you.
+                    </p>
 
-            </figure>
+                    <!-- Call-to-Action Buttons -->
+                    <div class="btn-row">
 
-            <!-- Call-to-Action Links -->
-            <p>
-                <a href="products.html">
-                    Explore Our Bakery Products
-                </a>
-            </p>
+                        <a class="btn btn--primary"
+                           href="products.html">
+                            Explore Our Bakery Products
+                        </a>
 
-            <p>
-                <a href="contact.html">
-                    Place a Pre-Order
-                </a>
-            </p>
+                        <a class="btn btn--ghost"
+                           href="contact.html">
+                            Place a Pre-Order
+                        </a>
 
-        </section>
+                    </div>
 
-        <hr>
+                </div>
 
-        <!-- ================================= -->
-        <!-- SECTION 2: BAKERY SPECIALTIES -->
-        <!-- ================================= -->
+                <!-- Bakery Image -->
+                <figure class="hero-media">
 
-        <section aria-labelledby="specialties-heading">
+                    <img
+                        src="assets/img/bakery-bread_c.png"
+                        alt="Freshly baked artisan bread"
+                        width="600"
+                        loading="eager">
 
-            <h2 id="specialties-heading">
-                What We're Known For
-            </h2>
+                    <figcaption>
+                        Freshly baked artisan bread from
+                        North Star Neighborhood Bakery.
+                    </figcaption>
 
-            <p>
-                At North Star Bakery, we take pride
-                in creating delicious baked goods that
-                our neighborhood can enjoy every day.
-            </p>
+                </figure>
 
-            <!-- Artisan Bread -->
-            <article>
-
-                <h3>Freshly Baked Artisan Breads</h3>
-
-                <p>
-                    Our artisan breads are prepared
-                    using traditional baking methods
-                    to create a golden crust and
-                    soft, flavorful center.
-                </p>
-
-                <p>
-                    From everyday sandwich bread
-                    to our signature artisan loaves,
-                    there is something for everyone.
-                </p>
-
-            </article>
-
-            <!-- Pastries -->
-            <article>
-
-                <h3>Homemade Pastries and Muffins</h3>
-
-                <p>
-                    Start your morning with our
-                    freshly baked pastries, muffins,
-                    croissants, and other sweet treats.
-                </p>
-
-                <p>
-                    Our pastries are prepared with
-                    care and baked fresh for customers
-                    to enjoy throughout the day.
-                </p>
-
-            </article>
-
-            <!-- Custom Cakes -->
-            <article>
-
-                <h3>Custom Cakes for Special Occasions</h3>
-
-                <p>
-                    Celebrate birthdays, graduations,
-                    anniversaries, and other special
-                    occasions with a custom cake
-                    from North Star Bakery.
-                </p>
-
-                <p>
-                    Customers can contact our bakery
-                    to discuss cake flavors,
-                    decorations, and personalized orders.
-                </p>
-
-            </article>
-
-            <!-- Customer Service -->
-            <article>
-
-                <h3>Friendly Neighborhood Service</h3>
-
-                <p>
-                    North Star Bakery is more than
-                    a place to purchase baked goods.
-                    We want every customer to feel
-                    welcome when visiting our bakery.
-                </p>
-
-            </article>
-
-            <p>
-                <a href="products.html">
-                    View Our Full Product Selection
-                </a>
-            </p>
+            </div>
 
         </section>
 
-        <hr>
+        <!-- =================================
+             SECTION 2: BAKERY SPECIALTIES
+        ================================== -->
 
-        <!-- ================================= -->
-        <!-- SECTION 3: FEATURED PRODUCT -->
-        <!-- ================================= -->
+        <section class="section section--alt"
+                 aria-labelledby="specialties-heading">
 
-        <section aria-labelledby="featured-heading">
+            <div class="wrap">
 
-            <h2 id="featured-heading">
-                Featured Item of the Week
-            </h2>
+                <p class="eyebrow">
+                    What Makes Our Bakery Special
+                </p>
 
-            <article>
+                <h2 id="specialties-heading">
+                    What We're Known For
+                </h2>
 
-                <h3>Our Signature Artisan Loaf</h3>
+                <p class="lede">
+                    At North Star Bakery, we take pride
+                    in creating delicious baked goods
+                    that our neighborhood can enjoy
+                    every day.
+                </p>
 
-                <!-- Responsive Featured Product Image -->
-                <figure>
+                <!-- Bakery Specialty Cards -->
+                <div class="grid-2 mt-2">
+
+                    <!-- Artisan Bread -->
+                    <article class="card">
+
+                        <h3>
+                            Freshly Baked Artisan Breads
+                        </h3>
+
+                        <p>
+                            Our artisan breads are prepared
+                            using traditional baking methods
+                            to create a golden crust and
+                            soft, flavorful center.
+                        </p>
+
+                        <p>
+                            From everyday sandwich bread
+                            to our signature artisan loaves,
+                            there is something for everyone.
+                        </p>
+
+                    </article>
+
+                    <!-- Pastries -->
+                    <article class="card">
+
+                        <h3>
+                            Homemade Pastries and Muffins
+                        </h3>
+
+                        <p>
+                            Start your morning with our
+                            freshly baked pastries, muffins,
+                            croissants, and other sweet treats.
+                        </p>
+
+                        <p>
+                            Our pastries are prepared with
+                            care and baked fresh for customers
+                            to enjoy throughout the day.
+                        </p>
+
+                    </article>
+
+                    <!-- Custom Cakes -->
+                    <article class="card">
+
+                        <h3>
+                            Custom Cakes for Special Occasions
+                        </h3>
+
+                        <p>
+                            Celebrate birthdays, graduations,
+                            anniversaries, and other special
+                            occasions with a custom cake
+                            from North Star Bakery.
+                        </p>
+
+                        <p>
+                            Customers can contact our bakery
+                            to discuss cake flavors,
+                            decorations, and personalized orders.
+                        </p>
+
+                    </article>
+
+                    <!-- Customer Service -->
+                    <article class="card">
+
+                        <h3>
+                            Friendly Neighborhood Service
+                        </h3>
+
+                        <p>
+                            North Star Bakery is more than
+                            a place to purchase baked goods.
+                            We want every customer to feel
+                            welcome when visiting our bakery.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <div class="btn-row">
+
+                    <a class="btn btn--primary"
+                       href="products.html">
+                        View Our Full Product Selection
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             SECTION 3: FEATURED PRODUCT
+        ================================== -->
+
+        <section class="section"
+                 aria-labelledby="featured-heading">
+
+            <div class="wrap split">
+
+                <!-- Featured Product Image -->
+                <figure class="feature-media">
 
                     <picture>
 
+                        <source
+                            media="(max-width: 600px)"
+                            srcset="assets/img/bakery-signature-loaf_c.png">
+
+                        <source
+                            media="(min-width: 601px)"
+                            srcset="assets/img/bakery-signature-loaf_c.png">
+
                         <img
-            src="/Users/yurif/Downloads/Bakery_c/bakery-signature-loaf_c.png"
-            alt="Freshly baked artisan sourdough bread with a golden crust resting on a kitchen towel"
-            width="500"
-            height="500"
-            loading="lazy">
+                            src="assets/img/bakery-signature-loaf_c.png"
+                            alt="Freshly baked artisan sourdough bread with a golden crust resting on a kitchen towel"
+                            width="500"
+                            height="500"
+                            loading="lazy">
 
                     </picture>
 
@@ -278,284 +366,425 @@
 
                 </figure>
 
+                <!-- Featured Product Information -->
+                <div>
+
+                    <p class="eyebrow">
+                        Featured Item of the Week
+                    </p>
+
+                    <h2 id="featured-heading">
+                        Our Signature Artisan Loaf
+                    </h2>
+
+                    <p>
+                        Our Signature Artisan Loaf is
+                        one of our favorite bakery items.
+                        Made with simple ingredients,
+                        this bread features a crispy,
+                        golden crust and a soft center.
+                    </p>
+
+                    <p>
+                        It is perfect for breakfast,
+                        sandwiches, family dinners,
+                        or simply enjoying with butter.
+                    </p>
+
+                    <h3>
+                        Why Customers Love It
+                    </h3>
+
+                    <ul class="feature-list">
+
+                        <li>
+                            Freshly baked using quality ingredients
+                        </li>
+
+                        <li>
+                            Golden, crispy outer crust
+                        </li>
+
+                        <li>
+                            Soft and flavorful inside
+                        </li>
+
+                        <li>
+                            Perfect for meals or snacks
+                        </li>
+
+                    </ul>
+
+                    <div class="btn-row">
+
+                        <a class="btn btn--primary"
+                           href="contact.html">
+                            Request a Signature Loaf Pre-Order
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             SECTION 4: VISIT OUR BAKERY
+        ================================== -->
+
+        <section class="section section--alt"
+                 aria-labelledby="visit-heading">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Come Visit Us
+                </p>
+
+                <h2 id="visit-heading">
+                    Visit Our Neighborhood Bakery
+                </h2>
+
+                <p class="lede">
+                    We invite you to stop by North Star
+                    Bakery and explore our selection
+                    of freshly baked breads, pastries,
+                    muffins, and desserts.
+                </p>
+
+                <div class="contact-grid mt-2">
+
+                    <!-- Bakery Location -->
+                    <div>
+
+                        <h3>
+                            Our Location
+                        </h3>
+
+                        <address>
+
+                            <strong>
+                                North Star Neighborhood Bakery
+                            </strong>
+
+                            <br>
+
+                            Your Local Neighborhood Bakery
+
+                            <br>
+
+                            Contact us for location details.
+
+                        </address>
+
+                        <p class="hint mt-2">
+                            We recommend placing special
+                            orders in advance to ensure
+                            availability.
+                        </p>
+
+                    </div>
+
+                    <!-- Bakery Hours -->
+                    <div class="card">
+
+                        <h3>
+                            Bakery Hours
+                        </h3>
+
+                        <div class="table-wrap">
+
+                            <table>
+
+                                <caption>
+                                    North Star Bakery Weekly Hours
+                                </caption>
+
+                                <thead>
+
+                                    <tr>
+                                        <th scope="col">Day</th>
+                                        <th scope="col">Hours</th>
+                                    </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Monday - Friday
+                                        </th>
+
+                                        <td>
+                                            7:00 AM - 6:00 PM
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Saturday
+                                        </th>
+
+                                        <td>
+                                            8:00 AM - 5:00 PM
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th scope="row">
+                                            Sunday
+                                        </th>
+
+                                        <td>
+                                            9:00 AM - 2:00 PM
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             SECTION 5: BAKERY AUDIO
+        ================================== -->
+
+        <section class="section"
+                 aria-labelledby="audio-heading">
+
+            <div class="wrap">
+
+                <div class="audio-card">
+
+                    <p class="eyebrow">
+                        A Welcome from Our Bakery
+                    </p>
+
+                    <h2 id="audio-heading">
+                        Hear From North Star Bakery
+                    </h2>
+
+                    <p>
+                        Take a moment to listen to a
+                        special welcome message from
+                        North Star Bakery.
+                    </p>
+
+                    <!-- HTML5 Audio Player -->
+                   <audio controls preload="none">
+
+                        <source
+                            src="assets/media/bakery-welcome_c.mp3"
+                            type="audio/mpeg">
+
+                        Your browser does not support
+                        the HTML5 audio element.
+
+                    </audio>
+
+                    <p class="fallback-note">
+                        <a href="assets/media/bakery-welcome_c.mp3"
+                            download>
+                            download>
+                             Download Our Welcome Message
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             SECTION 6: PRE-ORDER INFORMATION
+        ================================== -->
+
+        <section class="section cta-band"
+                 aria-labelledby="preorder-heading">
+
+            <div class="wrap">
+
+                <h2 id="preorder-heading">
+                    Planning Something Special?
+                </h2>
+
                 <p>
-                    Our Signature Artisan Loaf is
-                    one of our favorite bakery items.
-                    Made with simple ingredients,
-                    this bread features a crispy,
-                    golden crust and a soft center.
+                    North Star Bakery offers
+                    pre-order requests for customers
+                    who want to reserve their
+                    favorite baked goods.
                 </p>
 
                 <p>
-                    It is perfect for breakfast,
-                    sandwiches, family dinners,
-                    or simply enjoying with butter.
+                    Whether you need fresh bread
+                    for a family gathering,
+                    pastries for an event,
+                    or a custom cake for a
+                    celebration, we would love
+                    to help.
                 </p>
 
-                <h4>Why Customers Love It</h4>
+                <h3>
+                    How to Request a Pre-Order
+                </h3>
 
-                <ul>
-                    <li>Freshly baked using quality ingredients</li>
-                    <li>Golden, crispy outer crust</li>
-                    <li>Soft and flavorful inside</li>
-                    <li>Perfect for meals or snacks</li>
-                </ul>
+                <ol class="steps">
 
-                <p>
-                    <a href="contact.html">
-                        Request a Signature Loaf Pre-Order
+                    <li>
+                        Browse our bakery products.
+                    </li>
+
+                    <li>
+                        Choose the baked goods
+                        you would like to order.
+                    </li>
+
+                    <li>
+                        Visit our Contact and
+                        Pre-Orders page.
+                    </li>
+
+                    <li>
+                        Submit your request
+                        and preferred pickup date.
+                    </li>
+
+                    <li>
+                        Wait for confirmation
+                        from our bakery.
+                    </li>
+
+                </ol>
+
+                <div class="btn-row">
+
+                    <a class="btn btn--primary"
+                       href="contact.html">
+                        Contact Us or Request a Pre-Order
                     </a>
-                </p>
 
-            </article>
+                </div>
 
-        </section>
-
-        <hr>
-
-        <!-- ================================= -->
-        <!-- SECTION 4: VISIT OUR BAKERY -->
-        <!-- ================================= -->
-
-        <section aria-labelledby="visit-heading">
-
-            <h2 id="visit-heading">
-                Visit Our Neighborhood Bakery
-            </h2>
-
-            <p>
-                We invite you to stop by Sweet Crumbs
-                Bakery and explore our selection
-                of freshly baked breads, pastries,
-                muffins, and desserts.
-            </p>
-
-            <!-- Bakery Location -->
-            <h3>Our Location</h3>
-
-            <address>
-
-                <strong>North Star Neighborhood Bakery</strong>
-                <br>
-
-                Your Local Neighborhood Bakery
-                <br>
-
-                Contact us for location details.
-
-            </address>
-
-            <!-- Bakery Hours -->
-            <h3>Bakery Hours</h3>
-
-            <table>
-
-                <caption>
-                    North Star Bakery Weekly Hours
-                </caption>
-
-                <thead>
-                    <tr>
-                        <th scope="col">Day</th>
-                        <th scope="col">Hours</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <th scope="row">Monday - Friday</th>
-                        <td>7:00 AM - 6:00 PM</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="row">Saturday</th>
-                        <td>8:00 AM - 5:00 PM</td>
-                    </tr>
-
-                    <tr>
-                        <th scope="row">Sunday</th>
-                        <td>9:00 AM - 2:00 PM</td>
-                    </tr>
-
-                </tbody>
-
-            </table>
-
-            <p>
-                We recommend placing special
-                orders in advance to ensure
-                availability.
-            </p>
-
-        </section>
-
-        <hr>
-
-        <!-- ================================= -->
-        <!-- SECTION 5: BAKERY AUDIO -->
-        <!-- ================================= -->
-
-        <section aria-labelledby="audio-heading">
-
-            <h2 id="audio-heading">
-                A Welcome from Our Bakery
-            </h2>
-
-            <p>
-                Take a moment to listen to a
-                special welcome message from
-                North Star Bakery.
-            </p>
-
-            <!-- HTML5 Audio Player -->
-            <audio controls preload="none">
-
-                <source
-                    src="assets/media/bakery-welcome.mp3"
-                    type="audio/mpeg">
-
-                Your browser does not support
-                the HTML5 audio element.
-
-            </audio>
-
-            <p>
-                <a href="assets/media/bakery-welcome.mp3"
-                   download>
-                    Download Our Welcome Message
-                </a>
-            </p>
-
-        </section>
-
-        <hr>
-
-        <!-- ================================= -->
-        <!-- SECTION 6: PRE-ORDER INFORMATION -->
-        <!-- ================================= -->
-
-        <section aria-labelledby="preorder-heading">
-
-            <h2 id="preorder-heading">
-                Planning Something Special?
-            </h2>
-
-            <p>
-                North Star Bakery offers
-                pre-order requests for customers
-                who want to reserve their
-                favorite baked goods.
-            </p>
-
-            <p>
-                Whether you need fresh bread
-                for a family gathering,
-                pastries for an event,
-                or a custom cake for a
-                celebration, we would love
-                to help.
-            </p>
-
-            <h3>How to Request a Pre-Order</h3>
-
-            <ol>
-                <li>
-                    Browse our bakery products.
-                </li>
-
-                <li>
-                    Choose the baked goods
-                    you would like to order.
-                </li>
-
-                <li>
-                    Visit our Contact and
-                    Pre-Orders page.
-                </li>
-
-                <li>
-                    Submit your request
-                    and preferred pickup date.
-                </li>
-
-                <li>
-                    Wait for confirmation
-                    from our bakery.
-                </li>
-            </ol>
-
-            <p>
-                <a href="contact.html">
-                    Contact Us or Request a Pre-Order
-                </a>
-            </p>
+            </div>
 
         </section>
 
     </main>
 
-    <hr>
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
 
-    <!-- ===================================== -->
-    <!-- FOOTER -->
-    <!-- ===================================== -->
+    <footer class="site-footer">
 
-    <footer>
+        <div class="wrap footer-grid">
 
-        <!-- Bakery Information -->
-        <section aria-labelledby="footer-about">
+            <!-- Bakery Information -->
+            <div>
 
-            <h2 id="footer-about">
-                North Star Neighborhood Bakery
-            </h2>
+                <img
+                    class="footer-logo"
+                    src="assets/img/bakery-logo_c.png"
+                    alt="North Star Bakery logo"
+                    width="150"
+                    loading="lazy">
+
+                <h2 class="footer-title">
+                    North Star Neighborhood Bakery
+                </h2>
+
+                <p>
+                    Freshly Baked with Love Every Day!
+                </p>
+
+                <p>
+                    Serving our neighborhood with
+                    delicious breads, pastries,
+                    muffins, and custom cakes.
+                </p>
+
+            </div>
+
+            <!-- Footer Navigation -->
+            <nav aria-label="Footer navigation">
+
+                <h2 class="footer-title">
+                    Explore Our Website
+                </h2>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Our Products</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Our Bakery</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact and Pre-Orders
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Bakery Information -->
+            <div>
+
+                <h2 class="footer-title">
+                    Visit Our Bakery
+                </h2>
+
+                <p>
+                    North Star Neighborhood Bakery
+                </p>
+
+                <p>
+                    Fresh breads, pastries,
+                    muffins, and custom cakes.
+                </p>
+
+                <p>
+                    Monday - Friday: 7 AM - 6 PM
+                    <br>
+                    Saturday: 8 AM - 5 PM
+                    <br>
+                    Sunday: 9 AM - 2 PM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="wrap footer-bottom">
 
             <p>
-                Freshly Baked with Love Every Day!
+                &copy; 2026 North Star Bakery.
+                All Rights Reserved.
             </p>
 
-            <p>
-                Serving our neighborhood with
-                delicious breads, pastries,
-                muffins, and custom cakes.
-            </p>
-
-        </section>
-
-        <!-- Footer Navigation -->
-        <nav aria-label="Footer navigation">
-
-            <h2>Explore Our Website</h2>
-
-            <ul>
-
-                <li>
-                    <a href="index.html">Home</a>
-                </li>
-
-                <li>
-                    <a href="products.html">Our Products</a>
-                </li>
-
-                <li>
-                    <a href="about.html">About Our Bakery</a>
-                </li>
-
-                <li>
-                    <a href="contact.html">
-                        Contact and Pre-Orders
-                    </a>
-                </li>
-
-            </ul>
-
-        </nav>
-
-        <!-- Copyright -->
-        <p>
-            &copy; 2026 North Star Bakery.
-            All Rights Reserved.
-        </p>
+        </div>
 
     </footer>
 
